@@ -1,7 +1,7 @@
 window.FLIPS = {
 "meta": {
-"asof": "Nov. 30, 2026, 9:29 a.m. MT",
-"house_context": "NBC News had called 432 of 435 House races as of 11:23 a.m. ET, Nov. 30. Among called races, 52 seats changed party (49 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 51 seats as party gains.",
+"asof": "Nov. 30, 2026, 12:34 p.m. MT",
+"house_context": "NBC News had called 432 of 435 House races as of 2:34 p.m. ET, Nov. 30. Among called races, 52 seats changed party (49 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 51 seats as party gains.",
 "house_context_urls": [
 [
 "NBC News",
@@ -1694,6 +1694,22 @@ window.FLIPS = {
 "src": "MultiState Elections",
 "url": "https://www.multistate.us/elections/results/california-2026.html",
 "incdef": true,
+"note": ""
+},
+{
+"kind": "leg",
+"st": "CA",
+"office": "Assembly",
+"dist": "72",
+"winner": "Chris Kluwe",
+"wp": "D",
+"loser": "Gracey Van Der Mark (R)",
+"fr": "R",
+"to": "D",
+"status": "called",
+"src": "MultiState Elections",
+"url": "https://www.multistate.us/elections/results/california-2026.html",
+"incdef": false,
 "note": ""
 },
 {
@@ -10589,7 +10605,7 @@ window.FLIPS = {
 "CA": [
 [
 "Assembly",
-"1"
+"0"
 ],
 [
 "Senate",

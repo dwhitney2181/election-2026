@@ -1,6 +1,6 @@
 window.FLIPS = {
 "meta": {
-"asof": "Dec. 2, 2026, 4:16 p.m. MT",
+"asof": "Dec. 3, 2026, 10:29 a.m. MT",
 "house_context": "NBC News had called 432 of 435 House races as of 5:58 p.m. ET, Dec. 2. Among called races, 52 seats changed party (49 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 51 seats as party gains.",
 "house_context_urls": [
 [
@@ -4276,6 +4276,22 @@ window.FLIPS = {
 "kind": "leg",
 "st": "MA",
 "office": "State House",
+"dist": "2nd Plymouth",
+"winner": "Sarah Hewins",
+"wp": "D",
+"loser": "John Gaskey (R)",
+"fr": "R",
+"to": "D",
+"status": "called",
+"src": "MultiState Elections",
+"url": "https://www.multistate.us/elections/results/massachusetts-2026.html",
+"incdef": true,
+"note": ""
+},
+{
+"kind": "leg",
+"st": "MA",
+"office": "State House",
 "dist": "3rd Barnstable",
 "winner": "Jack Peter Richardson",
 "wp": "D",
@@ -5066,6 +5082,22 @@ window.FLIPS = {
 "loser": "Jeff Witte (R)",
 "fr": "R",
 "to": "D",
+"status": "called",
+"src": "MultiState Elections",
+"url": "https://www.multistate.us/elections/results/minnesota-2026.html",
+"incdef": true,
+"note": ""
+},
+{
+"kind": "leg",
+"st": "MN",
+"office": "State Senate",
+"dist": "4",
+"winner": "Austin Peterson",
+"wp": "R",
+"loser": "Rob Kupec (D)",
+"fr": "D",
+"to": "R",
 "status": "called",
 "src": "MultiState Elections",
 "url": "https://www.multistate.us/elections/results/minnesota-2026.html",
@@ -7956,6 +7988,22 @@ window.FLIPS = {
 "kind": "leg",
 "st": "OH",
 "office": "State House",
+"dist": "44",
+"winner": "David J. Fournier",
+"wp": "D",
+"loser": "Edward L. Schimmel (R), Lyndsey A. Stough (I)",
+"fr": "R",
+"to": "D",
+"status": "called",
+"src": "MultiState Elections",
+"url": "https://www.multistate.us/elections/results/ohio-2026.html",
+"incdef": false,
+"note": ""
+},
+{
+"kind": "leg",
+"st": "OH",
+"office": "State House",
 "dist": "49",
 "winner": "Krista Allison",
 "wp": "D",
@@ -10132,6 +10180,22 @@ window.FLIPS = {
 "kind": "leg",
 "st": "WA",
 "office": "State House",
+"dist": "25",
+"winner": "Jenn Marie Strickling",
+"wp": "D",
+"loser": "Cyndy Jacobsen (R)",
+"fr": "R",
+"to": "D",
+"status": "called",
+"src": "MultiState Elections",
+"url": "https://www.multistate.us/elections/results/washington-2026.html",
+"incdef": true,
+"note": ""
+},
+{
+"kind": "leg",
+"st": "WA",
+"office": "State House",
 "dist": "26",
 "winner": "Renee Hernandez Greenfield",
 "wp": "D",
@@ -10719,7 +10783,7 @@ window.FLIPS = {
 ],
 [
 "Senate",
-"1"
+"0"
 ]
 ],
 "IA": [
@@ -10775,7 +10839,7 @@ window.FLIPS = {
 "MA": [
 [
 "House",
-"1"
+"0"
 ],
 [
 "Senate",
@@ -10799,7 +10863,7 @@ window.FLIPS = {
 ],
 [
 "Senate",
-"1"
+"0"
 ]
 ],
 "MO": [
@@ -10881,7 +10945,7 @@ window.FLIPS = {
 "OH": [
 [
 "House",
-"1"
+"0"
 ],
 [
 "Senate",
@@ -10961,7 +11025,7 @@ window.FLIPS = {
 "TX": [
 [
 "House",
-"1"
+"0"
 ],
 [
 "Senate",
@@ -10981,7 +11045,7 @@ window.FLIPS = {
 "WA": [
 [
 "House",
-"1"
+"0"
 ],
 [
 "Senate",

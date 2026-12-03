@@ -1,7 +1,7 @@
 window.FLIPS = {
 "meta": {
-"asof": "Dec. 3, 2026, 1:32 p.m. MT",
-"house_context": "NBC News had called 432 of 435 House races as of 3:05 p.m. ET, Dec. 3. Among called races, 52 seats changed party (49 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 51 seats as party gains.",
+"asof": "Dec. 3, 2026, 4:06 p.m. MT",
+"house_context": "NBC News had called 432 of 435 House races as of 5:03 p.m. ET, Dec. 3. Among called races, 52 seats changed party (49 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 51 seats as party gains.",
 "house_context_urls": [
 [
 "NBC News",
@@ -6103,7 +6103,7 @@ window.FLIPS = {
 "dist": "4",
 "winner": "Cindy Maxwell-Ostdiek",
 "wp": "NP",
-"loser": "Brad von Gillern (Nonpartisan)",
+"loser": "Brad von Gillern (Nonpartisan; Republican)",
 "fr": "R",
 "to": "I",
 "status": "called",
@@ -6118,8 +6118,8 @@ window.FLIPS = {
 "office": "Legislature",
 "dist": "8",
 "winner": "Erin Feichtinger",
-"wp": "NP",
-"loser": "Josh Livingston (Nonpartisan)",
+"wp": "D",
+"loser": "Josh Livingston (Nonpartisan; Democrat)",
 "fr": "I",
 "to": "D",
 "status": "called",
@@ -6134,8 +6134,8 @@ window.FLIPS = {
 "office": "Legislature",
 "dist": "12",
 "winner": "Christy Knorr",
-"wp": "NP",
-"loser": "Merv Riepe (Nonpartisan)",
+"wp": "D",
+"loser": "Merv Riepe (Nonpartisan; Republican)",
 "fr": "R",
 "to": "D",
 "status": "called",
@@ -6150,8 +6150,8 @@ window.FLIPS = {
 "office": "Legislature",
 "dist": "18",
 "winner": "Jess Goldoni",
-"wp": "NP",
-"loser": "Taylor Royal (Nonpartisan)",
+"wp": "D",
+"loser": "Taylor Royal (Nonpartisan; Republican)",
 "fr": "R",
 "to": "D",
 "status": "called",
@@ -10739,7 +10739,7 @@ window.FLIPS = {
 "GA": [
 [
 "House",
-"1"
+"0"
 ],
 [
 "Senate",

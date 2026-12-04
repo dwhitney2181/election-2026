@@ -1,6 +1,6 @@
 window.FLIPS = {
 "meta": {
-"asof": "Dec. 3, 2026, 9:44 p.m. MT",
+"asof": "Dec. 4, 2026, 9:29 a.m. MT",
 "house_context": "NBC News had called 433 of 435 House races as of 8:24 p.m. ET, Dec. 3. Among called races, 53 seats changed party (50 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 52 seats as party gains.",
 "house_context_urls": [
 [
@@ -6055,7 +6055,7 @@ window.FLIPS = {
 "dist": "42",
 "winner": "Nicole Derenne",
 "wp": "D",
-"loser": "Connie Osowski (R) 45.3%",
+"loser": "Connie Osowski (R) 45.26%",
 "fr": "R",
 "to": "D",
 "status": "called",

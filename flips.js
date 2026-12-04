@@ -1,7 +1,7 @@
 window.FLIPS = {
 "meta": {
-"asof": "Dec. 3, 2026, 4:06 p.m. MT",
-"house_context": "NBC News had called 432 of 435 House races as of 5:03 p.m. ET, Dec. 3. Among called races, 52 seats changed party (49 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 51 seats as party gains.",
+"asof": "Dec. 3, 2026, 7:48 p.m. MT",
+"house_context": "NBC News had called 433 of 435 House races as of 8:24 p.m. ET, Dec. 3. Among called races, 53 seats changed party (50 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 52 seats as party gains.",
 "house_context_urls": [
 [
 "NBC News",
@@ -586,11 +586,11 @@ window.FLIPS = {
 "loser": "Brad Finstad (R)",
 "fr": "R",
 "to": "D",
-"status": "leading",
-"src": "NBC News count (+321 votes, 98.8% in)",
+"status": "called",
+"src": "NBC News call; NBC and ABC mark it as a party gain",
 "url": "https://www.nbcnews.com/politics/2026-elections/house-results",
-"incdef": false,
-"note": "Incumbent trailing"
+"incdef": true,
+"note": "Incumbent defeated"
 },
 {
 "kind": "house",

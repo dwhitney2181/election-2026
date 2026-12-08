@@ -1,7 +1,7 @@
 window.FLIPS = {
 "meta": {
-"asof": "Dec. 6, 2026, 11:04 a.m. MT",
-"house_context": "NBC News had called 433 of 435 House races as of 11:50 a.m. ET, Dec. 6. Among called races, 53 seats changed party (50 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 52 seats as party gains.",
+"asof": "Dec. 7, 2026, 9:33 p.m. MT",
+"house_context": "NBC News had called 433 of 435 House races as of 5:17 p.m. ET, Dec. 7. Among called races, 53 seats changed party (50 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 52 seats as party gains.",
 "house_context_urls": [
 [
 "NBC News",

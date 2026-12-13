@@ -1,7 +1,7 @@
 window.FLIPS = {
 "meta": {
-"asof": "Dec. 11, 2026, 7:41 p.m. MT",
-"house_context": "NBC News had called 433 of 435 House races as of 4:58 p.m. ET, Dec. 11. Among called races, 53 seats changed party (50 to Democrats, 3 to Republicans), as marked by NBC News or ABC News. ABC News marked 52 seats as party gains.",
+"asof": "Dec. 13, 2026, 2:14 a.m. MT",
+"house_context": "NBC News had called 435 of 435 House races as of 11:34 p.m. ET, Dec. 12. Among called races, 54 seats changed party (50 to Democrats, 4 to Republicans), as marked by NBC News or ABC News. ABC News marked 52 seats as party gains.",
 "house_context_urls": [
 [
 "NBC News",
@@ -895,6 +895,22 @@ window.FLIPS = {
 "url": "https://www.nbcnews.com/politics/2026-elections/house-results",
 "incdef": false,
 "note": "New Democratic-leaning district from court-ordered map"
+},
+{
+"kind": "house",
+"st": "LA",
+"office": "U.S. House",
+"dist": "6",
+"winner": "Blake Miguez",
+"wp": "R",
+"loser": "Chauna Banks (D)",
+"fr": "D",
+"to": "R",
+"status": "called",
+"src": "NBC News call; NBC marks it as a party gain",
+"url": "https://www.nbcnews.com/politics/2026-elections/house-results",
+"incdef": false,
+"note": ""
 },
 {
 "kind": "house",
